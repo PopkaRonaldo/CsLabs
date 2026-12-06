@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Элементы решения/">
+    <File Path="Class1.cs" />
+  </Folder>
+  <Project Path="../TestProject1/06 labtest.csproj" Id="bf117a4a-9cba-4330-b712-7443bf3834d1" />
+  <Project Path="06lab.csproj" />
+</Solution>
