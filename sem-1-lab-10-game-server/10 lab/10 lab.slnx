@@ -1,0 +1,5 @@
+<Solution>
+  <Folder Name="/Элементы решения/" />
+  <Project Path="../10 test/10 test.csproj" />
+  <Project Path="10 lab.csproj" />
+</Solution>
